@@ -1,7 +1,6 @@
 {
- "generated": "2026-12-07T14:00+00:00",
+ "generated": "2026-12-14T19:52+00:00",
  "weeks": [
-  "2026-09-21",
   "2026-09-28",
   "2026-10-05",
   "2026-10-12",
@@ -12,7 +11,8 @@
   "2026-11-16",
   "2026-11-23",
   "2026-11-30",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-14"
  ],
  "rows": [
   {
@@ -20,7 +20,6 @@
    "name": "Naukri",
    "blog": "https://www.naukri.com/blog",
    "counts": [
-    2,
     4,
     7,
     0,
@@ -31,11 +30,12 @@
     0,
     6,
     13,
-    1
+    5,
+    3
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 34
+   "total": 39
   },
   {
    "category": "Job portals / hiring platform",
@@ -66,12 +66,12 @@
    "counts": [
     0,
     0,
-    0,
     1,
     41,
     6,
     7,
     1,
+    0,
     0,
     0,
     0,
@@ -197,8 +197,8 @@
    "blog": "https://cutshort.io/blog",
    "counts": [
     0,
-    0,
     4,
+    0,
     0,
     0,
     0,
@@ -219,7 +219,6 @@
    "blog": "https://wellfound.com/blog",
    "counts": [
     0,
-    0,
     1,
     0,
     0,
@@ -229,18 +228,18 @@
     1,
     1,
     12,
+    4,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-07",
    "status": "OK",
-   "total": 15
+   "total": 19
   },
   {
    "category": "Campus / early talent",
    "name": "Internshala",
    "blog": "https://internshala.com/blog",
    "counts": [
-    27,
     13,
     1,
     24,
@@ -251,11 +250,12 @@
     22,
     11,
     13,
-    0
+    7,
+    3
    ],
-   "latest": "2026-12-06",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 144
+   "total": 127
   },
   {
    "category": "Campus / early talent",
@@ -284,12 +284,12 @@
    "name": "HirePro",
    "blog": "https://www.hirepro.in/blog",
    "counts": [
-    0,
     1,
     0,
     0,
     1,
     2,
+    0,
     0,
     0,
     0,
@@ -306,7 +306,6 @@
    "name": "Handshake",
    "blog": "https://joinhandshake.com/blog",
    "counts": [
-    0,
     14,
     0,
     0,
@@ -317,18 +316,18 @@
     32,
     111,
     1,
+    113,
     113
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 300
+   "total": 413
   },
   {
    "category": "ATS",
    "name": "Greenhouse",
    "blog": "https://www.greenhouse.com/blog",
    "counts": [
-    4,
     1,
     1,
     1,
@@ -339,18 +338,18 @@
     16,
     0,
     2,
-    0
+    2,
+    3
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 91
+   "total": 92
   },
   {
    "category": "ATS",
    "name": "Zoho Recruit",
    "blog": "https://www.zoho.com/recruit/blog",
    "counts": [
-    0,
     0,
     1,
     0,
@@ -361,40 +360,40 @@
     8,
     6,
     4,
+    10,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-11",
    "status": "RSS only (latest posts, partial)",
-   "total": 21
+   "total": 31
   },
   {
    "category": "ATS",
    "name": "Lever",
    "blog": "https://www.lever.co/blog",
    "counts": [
-    20,
-    0,
-    1,
+    2,
+    5,
     82,
-    3,
+    7,
     5,
     31,
     0,
     19,
     18,
     24,
+    0,
     0
    ],
-   "latest": "2026-12-05",
+   "latest": "2026-12-03",
    "status": "OK",
-   "total": 203
+   "total": 193
   },
   {
    "category": "ATS",
    "name": "Workable",
    "blog": "https://resources.workable.com",
    "counts": [
-    15,
     1,
     3,
     0,
@@ -405,11 +404,12 @@
     1,
     3,
     12,
-    0
+    18,
+    2
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 75
+   "total": 80
   },
   {
    "category": "ATS",
@@ -417,7 +417,6 @@
    "blog": "https://www.smartrecruiters.com/blog",
    "counts": [
     0,
-    0,
     2,
     1,
     1,
@@ -427,10 +426,11 @@
     1,
     1,
     1,
+    0,
     0
    ],
-   "latest": "2026-12-01",
-   "status": "RSS only (latest posts, partial)",
+   "latest": "",
+   "status": "No sitemap/RSS found (not at common paths) - add override",
    "total": 11
   },
   {
@@ -438,7 +438,6 @@
    "name": "Recruitee",
    "blog": "https://recruitee.com/blog",
    "counts": [
-    6,
     2,
     6,
     1,
@@ -449,18 +448,18 @@
     0,
     3,
     2,
-    0
+    31,
+    1
    ],
-   "latest": "2026-12-02",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 24
+   "total": 50
   },
   {
    "category": "ATS",
    "name": "Keka",
    "blog": "https://www.keka.com/blog",
    "counts": [
-    0,
     0,
     18,
     4,
@@ -471,11 +470,12 @@
     17,
     37,
     68,
+    65,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 165
+   "total": 230
   },
   {
    "category": "ATS",
@@ -526,7 +526,6 @@
    "name": "Manatal",
    "blog": "https://www.manatal.com/blog",
    "counts": [
-    7,
     17,
     0,
     13,
@@ -537,9 +536,10 @@
     4,
     8,
     13,
-    0
+    0,
+    7
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-14",
    "status": "OK",
    "total": 102
   },
@@ -551,19 +551,19 @@
     0,
     0,
     0,
-    0,
-    0,
+    1,
     26,
-    0,
+    1,
     0,
     147,
     18,
     18,
-    18
+    18,
+    0
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-11-05",
    "status": "OK",
-   "total": 227
+   "total": 229
   },
   {
    "category": "Assessment platforms",
@@ -596,12 +596,12 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
     0,
     4,
+    0,
     0,
     0
    ],
@@ -614,7 +614,6 @@
    "name": "iMocha",
    "blog": "https://www.imocha.io/blog",
    "counts": [
-    34,
     60,
     8,
     0,
@@ -625,18 +624,18 @@
     0,
     2,
     0,
+    0,
     0
    ],
    "latest": "2026-11-24",
    "status": "OK",
-   "total": 111
+   "total": 77
   },
   {
    "category": "Assessment platforms",
    "name": "Xobin",
    "blog": "https://xobin.com/blog",
    "counts": [
-    0,
     0,
     0,
     2,
@@ -647,11 +646,12 @@
     48,
     5,
     4,
+    4,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-07",
    "status": "OK",
-   "total": 509
+   "total": 513
   },
   {
    "category": "Assessment platforms",
@@ -684,18 +684,18 @@
     0,
     0,
     0,
-    0,
     52,
     2,
     0,
     1,
     16,
     3,
-    0
+    16,
+    1
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 74
+   "total": 91
   },
   {
    "category": "Assessment platforms",
@@ -708,16 +708,16 @@
     0,
     0,
     0,
-    0,
     103,
     5,
     2,
     2,
+    7,
     0
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 112
+   "total": 119
   },
   {
    "category": "Assessment platforms",
@@ -746,7 +746,6 @@
    "name": "Vervoe",
    "blog": "https://vervoe.com/blog",
    "counts": [
-    1,
     2,
     1,
     4,
@@ -757,11 +756,12 @@
     3,
     1,
     3,
+    10,
     0
    ],
-   "latest": "2026-12-02",
+   "latest": "2026-12-09",
    "status": "RSS only (latest posts, partial)",
-   "total": 19
+   "total": 28
   },
   {
    "category": "Assessment platforms",
@@ -772,8 +772,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
@@ -793,11 +793,11 @@
     0,
     0,
     0,
-    0,
     8,
     0,
     0,
     2,
+    0,
     0,
     0,
     0,
@@ -856,29 +856,29 @@
    "name": "Harver",
    "blog": "https://harver.com/blog",
    "counts": [
+    2,
+    5,
+    1,
     0,
+    1,
     0,
+    1,
+    8,
+    3,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    2,
     0
    ],
-   "latest": "2026-06-25",
+   "latest": "2026-12-09",
    "status": "OK",
-   "total": 0
+   "total": 23
   },
   {
    "category": "Gamified / personality / simulation",
    "name": "Arctic Shores",
    "blog": "https://www.arcticshores.com/insights",
    "counts": [
-    1,
+    0,
     0,
     0,
     0,
@@ -893,7 +893,7 @@
    ],
    "latest": "2026-09-23",
    "status": "OK",
-   "total": 1
+   "total": 0
   },
   {
    "category": "Gamified / personality / simulation",
@@ -910,8 +910,8 @@
     0,
     0,
     0,
-    0,
-    2
+    2,
+    0
    ],
    "latest": "2026-12-07",
    "status": "First-seen tracking (no lastmod in sitemap)",
@@ -944,7 +944,6 @@
    "name": "Honorlock",
    "blog": "https://honorlock.com/blog",
    "counts": [
-    3,
     0,
     9,
     1,
@@ -955,18 +954,18 @@
     0,
     4,
     2,
-    0
+    0,
+    1
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 25
+   "total": 23
   },
   {
    "category": "Proctoring",
    "name": "Talview",
    "blog": "https://www.talview.com/en/blog",
    "counts": [
-    2,
     0,
     1,
     0,
@@ -977,11 +976,12 @@
     0,
     4,
     1,
+    0,
     0
    ],
    "latest": "2026-12-02",
    "status": "RSS only (latest posts, partial)",
-   "total": 12
+   "total": 10
   },
   {
    "category": "Proctoring",
@@ -990,10 +990,10 @@
    "counts": [
     0,
     0,
-    0,
     4,
     0,
     3,
+    0,
     0,
     0,
     0,
@@ -1010,7 +1010,6 @@
    "name": "HireVue",
    "blog": "https://www.hirevue.com/blog",
    "counts": [
-    22,
     2,
     0,
     1,
@@ -1021,40 +1020,40 @@
     1,
     1,
     0,
+    1,
     0
    ],
-   "latest": "2026-11-24",
+   "latest": "2026-12-10",
    "status": "OK",
-   "total": 31
+   "total": 10
   },
   {
    "category": "AI interview",
    "name": "micro1",
    "blog": "https://www.micro1.ai/blog",
    "counts": [
-    0,
     1,
     1,
     3,
     0,
     2,
     0,
-    2,
+    3,
     3,
     0,
     2,
+    3,
     0
    ],
-   "latest": "2026-12-06",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 14
+   "total": 18
   },
   {
    "category": "AI interview",
    "name": "Mercor",
    "blog": "https://mercor.com/blog",
    "counts": [
-    0,
     2,
     2,
     2,
@@ -1065,11 +1064,12 @@
     0,
     2,
     2,
+    4,
     0
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 19
+   "total": 23
   },
   {
    "category": "AI interview",
@@ -1121,7 +1121,6 @@
    "blog": "https://www.intervue.io/blog",
    "counts": [
     7,
-    7,
     12,
     5,
     3,
@@ -1131,11 +1130,12 @@
     1,
     0,
     0,
+    0,
     0
    ],
    "latest": "2026-11-10",
    "status": "OK",
-   "total": 43
+   "total": 36
   },
   {
    "category": "AI interview",
@@ -1150,21 +1150,20 @@
     0,
     0,
     0,
-    0,
     456,
     510,
-    523
+    523,
+    536
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 1489
+   "total": 2025
   },
   {
    "category": "AI interview",
    "name": "BrightHire",
    "blog": "https://brighthire.com/blog",
    "counts": [
-    6,
     2,
     11,
     6,
@@ -1175,11 +1174,12 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "latest": "2026-11-03",
-   "status": "OK",
-   "total": 47
+   "latest": "",
+   "status": "First-seen tracking started (counts from next run)",
+   "total": 41
   },
   {
    "category": "AI interview",
@@ -1190,11 +1190,11 @@
     0,
     0,
     0,
-    0,
     1,
     2,
     0,
     12,
+    0,
     0,
     0,
     0
@@ -1232,7 +1232,6 @@
    "counts": [
     0,
     0,
-    0,
     2,
     10,
     4,
@@ -1241,11 +1240,12 @@
     5,
     0,
     6,
+    3,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 38
+   "total": 41
   },
   {
    "category": "AI screening",
@@ -1277,7 +1277,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -1285,6 +1284,7 @@
     0,
     0,
     4,
+    0,
     0
    ],
    "latest": "2026-12-03",
@@ -1297,7 +1297,6 @@
    "blog": "https://eightfold.ai/blog",
    "counts": [
     0,
-    0,
     1,
     4,
     0,
@@ -1307,18 +1306,18 @@
     11,
     1,
     0,
+    2,
     0
    ],
-   "latest": "2026-11-25",
+   "latest": "2026-12-10",
    "status": "OK",
-   "total": 27
+   "total": 29
   },
   {
    "category": "AI sourcing",
    "name": "hireEZ",
    "blog": "https://hireez.com/blog",
    "counts": [
-    0,
     0,
     11,
     2,
@@ -1327,6 +1326,7 @@
     3,
     2,
     1,
+    0,
     0,
     0,
     0
@@ -1340,7 +1340,6 @@
    "name": "SeekOut",
    "blog": "https://www.seekout.com/blog",
    "counts": [
-    0,
     8,
     2,
     0,
@@ -1348,6 +1347,7 @@
     3,
     0,
     9,
+    0,
     0,
     0,
     0,
@@ -1393,20 +1393,19 @@
     0,
     0,
     0,
-    0,
     1,
-    3
+    3,
+    4
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "First-seen tracking (no lastmod in sitemap)",
-   "total": 4
+   "total": 8
   },
   {
    "category": "AI calling",
    "name": "Ringg",
    "blog": "https://www.ringg.ai/blog",
    "counts": [
-    4,
     1,
     3,
     11,
@@ -1417,11 +1416,12 @@
     28,
     10,
     13,
-    2
+    11,
+    1
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 85
+   "total": 91
   },
   {
    "category": "AI calling",
@@ -1460,19 +1460,18 @@
     0,
     0,
     0,
-    0,
+    1,
     1
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "First-seen tracking (no lastmod in sitemap)",
-   "total": 1
+   "total": 2
   },
   {
    "category": "AI calling",
    "name": "Bland AI",
    "blog": "https://www.bland.ai/blog",
    "counts": [
-    0,
     8,
     21,
     7,
@@ -1482,19 +1481,19 @@
     26,
     298,
     6,
-    465,
+    487,
+    87,
     6
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 885
+   "total": 994
   },
   {
    "category": "AI calling",
    "name": "Retell AI",
    "blog": "https://www.retellai.com/blog",
    "counts": [
-    1,
     41,
     5,
     23,
@@ -1505,18 +1504,18 @@
     238,
     143,
     251,
+    505,
     0
    ],
-   "latest": "2026-12-04",
+   "latest": "2026-12-13",
    "status": "OK",
-   "total": 877
+   "total": 1381
   },
   {
    "category": "AI scheduling",
    "name": "GoodTime",
    "blog": "https://goodtime.io/blog",
    "counts": [
-    0,
     0,
     0,
     0,
@@ -1527,11 +1526,12 @@
     4,
     1,
     13,
+    2,
     0
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-09",
    "status": "OK",
-   "total": 21
+   "total": 23
   },
   {
    "category": "AI scheduling",
@@ -1560,7 +1560,6 @@
    "name": "Calendly",
    "blog": "https://calendly.com/blog",
    "counts": [
-    0,
     2,
     3,
     0,
@@ -1571,11 +1570,12 @@
     15,
     13,
     14,
-    0
+    0,
+    13
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 50
+   "total": 63
   },
   {
    "category": "AI scheduling",
@@ -1626,7 +1626,6 @@
    "name": "Devpost",
    "blog": "https://info.devpost.com/blog",
    "counts": [
-    0,
     5,
     0,
     0,
@@ -1637,6 +1636,7 @@
     0,
     3,
     4,
+    0,
     0
    ],
    "latest": "2026-12-04",
@@ -1648,7 +1648,6 @@
    "name": "Devfolio",
    "blog": "https://devfolio.co/blog",
    "counts": [
-    0,
     1,
     0,
     0,
@@ -1659,11 +1658,12 @@
     0,
     5,
     8,
+    2,
     0
    ],
-   "latest": "2026-12-01",
+   "latest": "2026-12-11",
    "status": "OK",
-   "total": 15
+   "total": 17
   },
   {
    "category": "Hackathons / ideathons / quizzes",
@@ -1692,7 +1692,6 @@
    "name": "MLH",
    "blog": "https://news.mlh.io",
    "counts": [
-    0,
     1,
     0,
     0,
@@ -1703,11 +1702,12 @@
     2,
     1,
     1,
+    3,
     0
    ],
-   "latest": "2026-12-03",
+   "latest": "2026-12-11",
    "status": "RSS only (latest posts, partial)",
-   "total": 13
+   "total": 16
   },
   {
    "category": "Hackathons / ideathons / quizzes",
@@ -1736,7 +1736,6 @@
    "name": "Kahoot",
    "blog": "https://kahoot.com/blog",
    "counts": [
-    9,
     5,
     3,
     0,
@@ -1747,18 +1746,18 @@
     17,
     11,
     116,
-    11
+    20,
+    7
    ],
-   "latest": "2026-12-07",
+   "latest": "2026-12-14",
    "status": "OK",
-   "total": 188
+   "total": 195
   },
   {
    "category": "Employer branding / ads",
    "name": "Glassdoor",
    "blog": "https://www.glassdoor.com/employers/blog",
    "counts": [
-    0,
     0,
     1,
     1,
@@ -1767,6 +1766,7 @@
     1,
     3,
     2,
+    0,
     0,
     0,
     0
